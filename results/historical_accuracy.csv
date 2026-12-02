@@ -1,0 +1,17 @@
+partition,dataset,attack,malicious_client_pct,fedavg_accuracy_pct,prfl_accuracy_pct,gain_percentage_points
+Non-IID,MNIST,targeted,50,75.36,98.55,23.19
+Non-IID,MNIST,untargeted,50,96.86,98.30,1.44
+Non-IID,Fashion-MNIST,targeted,50,63.72,87.40,23.68
+Non-IID,Fashion-MNIST,untargeted,50,80.15,87.47,7.32
+Non-IID,CIFAR-10,targeted,50,44.99,61.78,16.79
+Non-IID,CIFAR-10,untargeted,50,59.72,64.86,5.14
+Non-IID,CIFAR-100,targeted,50,37.14,54.15,17.01
+Non-IID,CIFAR-100,untargeted,50,32.80,50.29,17.49
+IID,MNIST,targeted,50,98.17,98.99,0.82
+IID,MNIST,untargeted,50,98.03,98.63,0.60
+IID,Fashion-MNIST,targeted,50,88.40,90.65,2.25
+IID,Fashion-MNIST,untargeted,50,86.61,90.69,4.08
+IID,CIFAR-10,targeted,50,71.14,77.32,6.18
+IID,CIFAR-10,untargeted,50,64.79,77.14,12.35
+IID,CIFAR-100,targeted,50,60.17,64.94,4.77
+IID,CIFAR-100,untargeted,50,44.57,64.52,19.95

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the PRFL experiment code or measurements."
+title: "PRFL: Federated learning and protocol experiments"
+type: software
+authors:
+  - name: "PRFL contributors"
+license: MIT
+repository-code: "https://github.com/wangyongsmile/PRFL"
